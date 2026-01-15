@@ -1,6 +1,15 @@
 # 🌱 Responsible AI
 
-> *Building AI solutions that reduce cost of living and solve humanity's problems, not just optimize production.*
+> *## A Personal Realisation
+
+AI has successfully shifted me from "plan, design, build" to "I can ship code"
+mindset.
+
+I can deploy a state-of-the-art language model in minutes.
+
+I can fine-tune BERT variants before my coffee gets cold.
+
+I can build and ship RAG systems faster than ever before..*
 
 ## 🎯 Mission (IKIGAI)
 
