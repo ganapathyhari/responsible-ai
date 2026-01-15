@@ -1,6 +1,6 @@
 # 🌱 Responsible AI
 
-> *## A Personal Realisation
+> *## <b> A Personal Realisation </b>
 
 AI has successfully shifted me from "plan, design, build" to "I can ship code"
 mindset.
@@ -12,6 +12,23 @@ I can fine-tune BERT variants before my coffee gets cold.
 I can build and ship RAG systems faster than ever before..*
 
 ## 🎯 Mission (IKIGAI)
+
+**But then I read something that stopped me cold.**
+
+Training a single AI model can emit more CO2 than five cars will produce in
+their entire lifetimes. And I've deployed dozens of models this year alone.
+
+This led me back to my IKIGAI: What should I build with AI?
+
+□ Help the economy—not simply production
+
+□ Can't be the solution for everything & the value of nothing
+
+□ Simply reduce the cost of living (e.g., life-saving drugs, groceries)
+
+□ **Be part of building solutions to all or some of humanity's problems**
+
+**If my AI solutions contribute to climate change, am I really solving problems?**
 
 This repository tracks the **environmental and qualitative responsibility** of AI models. We believe AI should:
 
