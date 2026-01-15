@@ -20,12 +20,6 @@ their entire lifetimes. And I've deployed dozens of models this year alone.
 
 This led me back to my IKIGAI: What should I build with AI?
 
-□ Help the economy—not simply production
-
-□ Can't be the solution for everything & the value of nothing
-
-□ Simply reduce the cost of living (e.g., life-saving drugs, groceries)
-
 □ **Be part of building solutions to all or some of humanity's problems**
 
 **If my AI solutions contribute to climate change, am I really solving problems?**
@@ -192,6 +186,11 @@ If you use this repository in research, please cite:
 **Key Papers on AI CO2 Emissions:**
 - Strubell et al. (2019): [Energy and Policy Considerations for Deep Learning in NLP](https://arxiv.org/abs/1906.02243)
 - Patterson et al. (2021): [Carbon Emissions and Large Neural Network Training](https://arxiv.org/abs/2104.10350)
+- https://mlco2.github.io/impact/
+
+https://codecarbon.io/
+
+https://huggingface.co/blog/carbon-emissions-on-the-hub
 
 **Data Sources:**
 - [Hugging Face Hub](https://huggingface.co/models) — 10K+ models with metadata
