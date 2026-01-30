@@ -1,6 +1,6 @@
 # 🌱 Responsible AI
 
-> *## <b> A Personal Realisation </b>
+## <b> A Personal Realisation </b>
 
 AI has successfully shifted me from "plan, design, build" to "I can ship code"
 mindset.
